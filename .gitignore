@@ -1,0 +1,33 @@
+# Local databases & browser storage dumps
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+
+# Web / TypeScript
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Secrets & local config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Editor & OS noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
